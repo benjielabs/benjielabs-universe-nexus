@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+@font-face {
+  font-family: 'Freedom45';
+  src: url('/assets/fonts/Freedom45.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Walkway Rounded';
+  src: url('/assets/fonts/Walkway rounded.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Beauty Glitch Demo';
+  src: url('/assets/fonts/Beauty Glitch Demo.ttf') format('truetype');
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #000000;
+  color: #1A9FD4;
+  font-family: 'Roboto', sans-serif;
+}
